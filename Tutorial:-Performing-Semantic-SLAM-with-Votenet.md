@@ -300,11 +300,11 @@ Now we have a robot that can drive through an environment trajectory, and detect
 
 3. Manually evaluating results after every submission quickly becomes tiresome, especially when rapidly developing an algorithm with iterative improvements. The BenchBot software stack has inbuilt tools to automatically evaluate the results of a submission:
     ```
-    u@pc:~$ benchbot_submit --evalute-results omq --native python3 ~/my_semantic_slam/my_semantic_slam.py
+    u@pc:~$ benchbot_submit --evaluate-results omq --native python3 ~/my_semantic_slam/my_semantic_slam.py
     ```
     You can also easily save a copy of your results at a more convenient location:
     ```
-    u@pc:~$ benchbot_submit --evalute-results omq --results-location ~/my_semantic_slam/results.json --native python3 ~/my_semantic_slam/my_semantic_slam.py
+    u@pc:~$ benchbot_submit --evaluate-results omq --results-location ~/my_semantic_slam/results.json --native python3 ~/my_semantic_slam/my_semantic_slam.py
     ```
     Note: these commands rely on you saving your results at the location provided by `filename` in the `save_result()` function. The commands won't work if you save elsewhere as they have no way of knowing where the results were saved.
 
