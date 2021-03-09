@@ -176,7 +176,7 @@ Votenet is a detector produced by the Facebook research group which produces 3D 
     ```
     Compile the CUDA layers for PointNet++:
     ```
-    u@pc:~/votenet$ cd pointnet2 && sudo python3 setup.py install
+    u@pc:~/votenet$ cd pointnet2 && python3 setup.py install
     ```
     Install Votenet dependencies:
     ```
