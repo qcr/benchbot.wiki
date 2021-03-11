@@ -316,7 +316,7 @@ This involves many monotonous manual steps, with potential for human error to cr
 
 If you are still running `benchbot_run`, please make sure to kill it at this point with CTRL^C. To automatically run our semantic SLAM solution over two environments, then score the results on completion:
 ```
-u@pc:~$ benchbot_batch --task semantic_slam:passive:ground_truth --robot carter --envs miniroom:1,miniroom:5 --score-results omq --native python3 ~/my_semantic_slam/my_semantic_slam.py
+u@pc:~$ benchbot_batch --task semantic_slam:passive:ground_truth --robot carter --envs miniroom:1,miniroom:5 --evaluate-with omq --native python3 ~/my_semantic_slam/my_semantic_slam.py
 ```
 
 The `benchbot_batch` script includes a number of options for customising the automated run, which can be viewed with `benchbot_batch --help`. We finish with another couple of examples of using `benchbot_batch` to explore the performance of your algorithm:
@@ -327,7 +327,7 @@ The `benchbot_batch` script includes a number of options for customising the aut
     ```
 - Using a pre-defined environment batch, like those in the [batches_isaac add-on](https://github.com/benchbot-addons/batches_isaac) to produce a summary of our examples performance:
     ```
-    u@pc:~$ benchbot_batch --robot carter --task semantic_slam:passive:ground_truth --envs-batch develop_1 --score-results omq --native python3 ~/my_semantic_slam/my_semantic_slam.py
+    u@pc:~$ benchbot_batch --robot carter --task semantic_slam:passive:ground_truth --envs-batch develop_1 --evaluate-with omq --native python3 ~/my_semantic_slam/my_semantic_slam.py
     ```
     <p align="center">
       <img src="./res_tutorial/v_benchbot_batch_short.gif" alt="Using the autonomous powers of benchbot_batch">
