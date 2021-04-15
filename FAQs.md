@@ -23,8 +23,19 @@ Please update your system to allow use of pip without requiring root. A simple s
 u@pc:~$ python3 -m venv --system-site-packages myvenv
 u@pc:~$ echo "source $(pwd)/myvenv/bin/activate" >> ~/.bashrc
 ```
+## Why can't I use Vulkan rendering with my remote setup
 
-## I can't use the simulated environments headlessly due to Vulkan crashes
+Please see [this issue](https://github.com/qcr/benchbot/issues/18) for a discussion of the issues.
+
+In a nutshell, you can use any remote access method that still performs rendering using the hardware on your BenchBot system (i.e. the actual GPU sitting on your server). Most remote methods create virtual X sessions or pass rendering commands to your client machine, which breaks Vulkan's dependence on your server's rendering hardware.
+
+See the following comments for extended details:
+1. https://github.com/qcr/benchbot/issues/18#issuecomment-805278637
+2. https://github.com/qcr/benchbot/issues/18#issuecomment-807727802
+
+We welcome better solutions, but don't have the time to invest at the moment. A great alternate solution is to use OpenGL instead as described directly below.
+
+## I need to get around the Vulkan-related crashes to use BenchBot remotely
 
 As the BenchBot Environments for Active Robotics (BEAR) are simulated using Isaac 2019.2, we follow their recommended settings and use Vulkan for rendering which, for the version of Unreal Engine being run, does not allow for headless operation.
 
@@ -37,3 +48,4 @@ benchbot_run --task <task_name> --env <env_name> --robot carter_remote
 ```
 
 _**Warning!** This approach does not use Isaac's recommended settings and it is not fully clear yet how much this will effect operation of the simulator, or the effects it may have on the tasks being performed within BenchBot._
+
