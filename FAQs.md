@@ -30,11 +30,10 @@ As the BenchBot Environments for Active Robotics (BEAR) are simulated using Isaa
 
 As a workaround, we have introduced the `carter_remote` robot within the [`robots_isaac` addon](https://github.com/benchbot-addons/robots_isaac). This runs the simulation using OpenGL rather than Vulkan, and will operate headlessly if there's no screen to render to. This should enable remote access and operation of BenchBot via ssh.
 
-_**Warning!** This approach does not use Isaac's recommended settings and it is not fully clear yet how much this will effect operation of the simulator, or the effects it may have on the tasks being performed within BenchBot._
-
-Assuming your `robots_isaac`, `envs_isaac_challenge`, and `envs_isaac_develop` addons are up-to-date, operating headlessly should be as simple as the following when setting up an environment
+Assuming your `robots_isaac`, `envs_isaac_challenge`, and `envs_isaac_develop` addons are up-to-date, headlessl operation should be as simple as the following when setting up an environment
 
 ```
 benchbot_run --task <task_name> --env <env_name> --robot carter_remote
 ```
 
+_**Warning!** This approach does not use Isaac's recommended settings and it is not fully clear yet how much this will effect operation of the simulator, or the effects it may have on the tasks being performed within BenchBot._
