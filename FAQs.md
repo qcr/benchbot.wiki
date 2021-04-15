@@ -25,7 +25,7 @@ u@pc:~$ echo "source $(pwd)/myvenv/bin/activate" >> ~/.bashrc
 ```
 ## Why can't I use Vulkan rendering with my remote setup
 
-Please see [this issue](https://github.com/qcr/benchbot/issues/18) for a discussion of the issues.
+Please see [this issue](https://github.com/qcr/benchbot/issues/18) for a discussion around the causes.
 
 In a nutshell, you can use any remote access method that still performs rendering using the hardware on your BenchBot system (i.e. the actual GPU sitting on your server). Most remote methods create virtual X sessions or pass rendering commands to your client machine, which breaks Vulkan's dependence on your server's rendering hardware.
 
