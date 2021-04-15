@@ -24,13 +24,13 @@ u@pc:~$ python3 -m venv --system-site-packages myvenv
 u@pc:~$ echo "source $(pwd)/myvenv/bin/activate" >> ~/.bashrc
 ```
 
-## I cannot use the simulated environments headlessly on a remote machine via ssh
+## I can't use the simulated environments headlessly due to Vulkan crashes
 
 As the BenchBot Environments for Active Robotics (BEAR) are simulated using Isaac 2019.2, we follow their recommended settings and use Vulkan for rendering which, for the version of Unreal Engine being run, does not allow for headless operation.
 
-As a workaround, we have introduced the `carter_remote` robot within the `robots_isaac` addon. This operates the simulation using OpenGL rather than Vulkan and if there is no screen to render to, will operate headlessly. This should enable remote access and operation of BenchBot via ssh.
+As a workaround, we have introduced the `carter_remote` robot within the [`robots_isaac` addon](https://github.com/benchbot-addons/robots_isaac). This runs the simulation using OpenGL rather than Vulkan, and will operate headlessly if there's no screen to render to. This should enable remote access and operation of BenchBot via ssh.
 
-**Warning!** This approach does not use Isaac's recommended settings and it is not fully clear yet how much this will effect operation of the simulator, or the effects it may have on the tasks being performed within benchbot.
+_**Warning!** This approach does not use Isaac's recommended settings and it is not fully clear yet how much this will effect operation of the simulator, or the effects it may have on the tasks being performed within BenchBot._
 
 Assuming your `robots_isaac`, `envs_isaac_challenge`, and `envs_isaac_develop` addons are up-to-date, operating headlessly should be as simple as the following when setting up an environment
 
