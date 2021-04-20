@@ -42,7 +42,7 @@ Run through the installation and getting started steps from the [BenchBot softwa
 
 3. Lastly, confirm your submissions can interact with the simulator by using one of the [examples](https://github.com/benchbot-addons/examples_base) installed with the software stack (run this script in a separate terminal to `benchbot_run` from above):
     ```
-    u@pc:~$ benchbot_submit --native --example hello_passive
+    u@pc:~$ benchbot_submit --example hello_passive
     ```
     This simple example steps the robot through each pose in the trajectory provided by passive mode, and exits once the trajectory is complete as shown below:
 
