@@ -191,7 +191,7 @@ Votenet is a detector produced by the Facebook research group which produces 3D 
 
     Instead, we will use the helper functions provided by the `votenet_benchbot.py` script from the [BenchBot examples](https://github.com/roboticvisionorg/benchbot_examples). Add the script into our project folder:
     ```
-    u@pc:~/my_semantic_slam$ wget https://raw.githubusercontent.com/RoboticVisionOrg/benchbot_examples/master/semantic_slam_attempt/votenet_benchbot.py
+    u@pc:~/my_semantic_slam$ wget https://raw.githubusercontent.com/benchbot-addons/examples_ssu/master/examples/.semantic_slam_attempt/votenet_benchbot.py
     ```
     Edit the `ROOT_DIR` declaration at the top of the script to point to where you installed Votenet. Based on what we did above, this will be the required edit:
     ```python
