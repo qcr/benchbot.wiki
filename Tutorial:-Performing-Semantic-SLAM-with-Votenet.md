@@ -87,7 +87,7 @@ Now that we have a working installation of the BenchBot software stack, and have
    u@pc:~$ benchbot_submit --native python3 ~/my_semantic_slam/my_semantic_slam.py
    ```
 
-   As shown below, the script exits immediately after printing the string.
+   Note, the `--native` flag will use whatever Python environment you have configured in your current terminal. This supports Conda, Python virtual environments, and vanilla installs. As shown below, the script exits immediately after printing the string.
 
    <p align="center">
      <img src="./res_tutorial/ii_hello_world_short.gif" alt="Hello world with BenchBot">
