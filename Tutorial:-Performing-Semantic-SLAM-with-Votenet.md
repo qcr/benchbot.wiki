@@ -87,7 +87,7 @@ Now that we have a working installation of the BenchBot software stack, and have
    u@pc:~$ benchbot_submit --native python3 ~/my_semantic_slam/my_semantic_slam.py
    ```
 
-   (note: a shebang with an executable script can be used instead of explicitly run the script with `python3`). As shown below, the script exits immediately after printing the string.
+   As shown below, the script exits immediately after printing the string.
 
    <p align="center">
      <img src="./res_tutorial/ii_hello_world_short.gif" alt="Hello world with BenchBot">
