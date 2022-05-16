@@ -34,10 +34,10 @@ Run through the installation and getting started steps from the [BenchBot softwa
 
    The script will detect any known invalid system configurations, and interactively offer to fix detected issues. The installer is idempotent, meaning that you can run it again at any time to complete an unfinished installation, verify the integrity of a current installation, or update an existing installation. Please [open an issue](https://github.com/qcr/benchbot/issues) if you encounter any issues during installation.
 
-2. Verify success of the installation by running the `carter` robot in the first scene of the `miniroom` environment, with the task settings we will be using for this tutorial:
+2. Verify success of the installation by running the `carter_omni` robot in the first scene of the `miniroom` environment, with the task settings we will be using for this tutorial:
 
    ```
-   u@pc:~$ benchbot_run --robot carter --env miniroom:1 --task semantic_slam:passive:ground_truth
+   u@pc:~$ benchbot_run --robot carter_omni --env miniroom:1 --task semantic_slam:passive:ground_truth
    ```
 
    (remember to use the `-f` flag if you would like to skip the initial check for updates when running the system). At this point, you should see something like the screen below:
@@ -80,7 +80,7 @@ Now that we have a working installation of the BenchBot software stack, and have
    Miniroom is a small environment, good for quick testing while developing. Execute the following two commands in their own terminal to run the 'Hello World' script against this environment:
 
    ```
-   u@pc:~$ benchbot_run --robot carter --env miniroom:1 --task semantic_slam:passive:ground_truth
+   u@pc:~$ benchbot_run --robot carter_omni --env miniroom:1 --task semantic_slam:passive:ground_truth
    ```
 
    ```
@@ -350,18 +350,18 @@ This involves many monotonous manual steps, with potential for human error to cr
 If you are still running `benchbot_run`, please make sure to kill it at this point with CTRL^C. To automatically run our semantic SLAM solution over two environments, then score the results on completion:
 
 ```
-u@pc:~$ benchbot_batch --task semantic_slam:passive:ground_truth --robot carter --envs miniroom:1,miniroom:5 --evaluate-with omq --native python3 ~/my_semantic_slam/my_semantic_slam.py
+u@pc:~$ benchbot_batch --task semantic_slam:passive:ground_truth --robot carter_omni --envs miniroom:1,miniroom:5 --evaluate-with omq --native python3 ~/my_semantic_slam/my_semantic_slam.py
 ```
 
 The `benchbot_batch` script includes a number of options for customising the automated run, which can be viewed with `benchbot_batch --help`. We finish with another couple of examples of using `benchbot_batch` to explore the performance of your algorithm:
 
 - Naming your results with the 'my_semantic_slam' prefix, and saving a ZIP archive containing all results:
   ```
-  u@pc:~$ benchbot_batch --task semantic_slam:passive:ground_truth --robot carter --envs miniroom:1,miniroom:5 --prefix my_semantic_slam --zip --native python3 ~/my_semantic_slam/my_semantic_slam.py
+  u@pc:~$ benchbot_batch --task semantic_slam:passive:ground_truth --robot carter_omni --envs miniroom:1,miniroom:5 --prefix my_semantic_slam --zip --native python3 ~/my_semantic_slam/my_semantic_slam.py
   ```
 - Using a pre-defined environment batch, like those in the [batches_isaac add-on](https://github.com/benchbot-addons/batches_isaac) to produce a summary of our examples performance:
   ```
-  u@pc:~$ benchbot_batch --robot carter --task semantic_slam:passive:ground_truth --envs-batch develop_1 --evaluate-with omq --native python3 ~/my_semantic_slam/my_semantic_slam.py
+  u@pc:~$ benchbot_batch --robot carter_omni --task semantic_slam:passive:ground_truth --envs-batch develop_1 --evaluate-with omq --native python3 ~/my_semantic_slam/my_semantic_slam.py
   ```
     <p align="center">
       <img src="./res_tutorial/v_benchbot_batch_short.gif" alt="Using the autonomous powers of benchbot_batch">
