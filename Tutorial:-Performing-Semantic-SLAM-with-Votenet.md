@@ -186,7 +186,7 @@ Now that we have a working installation of the BenchBot software stack, and have
 
 ## Part III: Using [Votenet](https://github.com/facebookresearch/votenet) for Object Detection
 
-**_Note: Votenet doesn't currently support GTX30 series cards, so unfortunately the tutorial won't work for these targets (due to it depending on an old version of PyTorch, which depends on old CUDA versions, which don't understand how to compile layers for the GTX30 series architectures)_**
+**_Note: Votenet doesn't currently support GTX30 series cards, so unfortunately the tutorial won't work for these targets (due to it depending on an old version of PyTorch, which depends on old CUDA versions, which don't understand how to compile layers for the GTX30 series architectures). There is a [posted workaround here](https://github.com/facebookresearch/votenet/issues/108) though that users have verified as working._**
 
 Votenet is a detector produced by the Facebook research group which produces 3D object detections from point clouds. In this section of the tutorial we will use Votenet to detect objects directly in the observations provided by the BenchBot API.
 
