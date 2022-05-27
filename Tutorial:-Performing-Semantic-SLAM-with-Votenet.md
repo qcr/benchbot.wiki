@@ -213,10 +213,10 @@ Votenet is a detector produced by the Facebook research group which produces 3D 
    ```
 2. After each step, the BenchBot API returns a set of observations described in the [BenchBot API documentation](https://github.com/qcr/benchbot_api#observation-channels). We need to use the RGB images, depth images, and various poses in the observations to create a 3D point cloud for Votenet. Votenet also needs to be configured for our detections, initialised, and be called with data in its expected format. All of these are quite involved, and mostly specific to using Votenet as a detector, so we will not discuss them in detail in this tutorial.
 
-   Instead, we will use the helper functions provided by the `votenet_benchbot.py` script from the [BenchBot examples](https://github.com/qcr/benchbot_examples). Add the script into our project folder:
+   Instead, we will use the helper functions provided by the `votenet_benchbot.py` script from the [BenchBot SSU examples](https://github.com/benchbot-addons/examples_ssu). Add the script into our project folder:
 
    ```
-   u@pc:~/my_semantic_slam$ wget https://raw.githubusercontent.com/benchbot-addons/examples_ssu/master/examples/.semantic_slam_attempt/votenet_benchbot.py
+   u@pc:~/my_semantic_slam$ wget  https://raw.githubusercontent.com/benchbot-addons/examples_ssu/master/examples/.semantic_slam_attempt/votenet_benchbot.py
    ```
 
    Edit the `ROOT_DIR` declaration at the top of the script to point to where you installed Votenet. Based on what we did above, this will be the required edit:
